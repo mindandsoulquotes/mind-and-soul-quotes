@@ -1,0 +1,46 @@
+backend:
+  name: github
+  repo: mindandsoulquotes/mind-and-soul-quotes
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "quotes"
+    label: "Quotes"
+    files:
+      - name: "quotes"
+        label: "All quotes"
+        file: "quotes.json"
+        fields:
+          - label: "Quote of the Week"
+            name: "featured"
+            widget: "object"
+            fields:
+              - { label: "Quote", name: "text", widget: "text" }
+              - { label: "Author", name: "author", widget: "string" }
+              - { label: "Source (book or work)", name: "source", widget: "string", required: false }
+              - { label: "Reader's note (short explanation)", name: "note", widget: "text" }
+          - label: "Quotes"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.author}}: {{fields.text}}"
+            fields:
+              - { label: "Quote", name: "text", widget: "text" }
+              - { label: "Author", name: "author", widget: "string" }
+              - { label: "Source (book or work)", name: "source", widget: "string", required: false }
+              - { label: "Reflection (short explanation)", name: "reflection", widget: "text", required: false }
+
+  - name: "articles"
+    label: "Articles"
+    folder: "articles"
+    create: true
+    extension: "md"
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Short summary (shown in the list and on Google)", name: "excerpt", widget: "text" }
+      - { label: "Article", name: "body", widget: "markdown" }

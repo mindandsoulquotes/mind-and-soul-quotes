@@ -1,0 +1,46 @@
+{
+  "featured": {
+    "text": "The soul is dyed by the thoughts.",
+    "author": "Marcus Aurelius",
+    "source": "Meditations, Book 5 (George Long translation)",
+    "note": "The emperor wrote this to himself, never expecting readers. The point is practical: whatever you dwell on day after day slowly colours the person you become."
+  },
+  "items": [
+    {
+      "text": "One cannot think well, love well, sleep well, if one has not dined well.",
+      "author": "Virginia Woolf",
+      "source": "A Room of One’s Own",
+      "reflection": "Woolf slips this line into an essay about women, money and the freedom to write. It reads like a joke, but the claim is serious: good thinking needs ordinary comfort, and the mind does not work apart from the body."
+    },
+    {
+      "text": "The mass of men lead lives of quiet desperation.",
+      "author": "Henry David Thoreau",
+      "source": "Walden",
+      "reflection": "Thoreau writes this near the start of Walden, asking why people work so hard for things they barely have time to enjoy. The word quiet does the work: the unhappiness is so common that it no longer looks like a problem."
+    },
+    {
+      "text": "To be great is to be misunderstood.",
+      "author": "Ralph Waldo Emerson",
+      "source": "Self-Reliance",
+      "reflection": "Emerson offers this as comfort to anyone judged for staying true to their own mind instead of other people’s expectations. He does not say that being misunderstood makes you great, only that greatness rarely arrives with applause."
+    },
+    {
+      "text": "We suffer more often in imagination than in reality.",
+      "author": "Seneca",
+      "source": "Letters to Lucilius (Richard Gummere translation)",
+      "reflection": "Seneca writes this in a letter about fear, pointing out that most of what frightens us never arrives. His advice is to ask what is actually happening right now before the mind builds a worse version."
+    },
+    {
+      "text": "I am no bird; and no net ensnares me.",
+      "author": "Charlotte Brontë",
+      "source": "Jane Eyre",
+      "reflection": "Jane says this to Rochester when he tries to hold her with promises and flattery. It remains one of the clearest statements in Victorian fiction that love without freedom is not enough."
+    },
+    {
+      "text": "There is no charm equal to tenderness of heart.",
+      "author": "Jane Austen",
+      "source": "Emma",
+      "reflection": "A line from Emma, a novel better known for its comedy than its sentiment. Austen keeps returning to the idea that real charm comes from how people treat each other, not from wit or manner."
+    }
+  ]
+}
